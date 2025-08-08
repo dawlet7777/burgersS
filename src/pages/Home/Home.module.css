@@ -1,0 +1,19 @@
+.filter {
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+
+.pizzas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
